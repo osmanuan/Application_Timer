@@ -1,0 +1,8 @@
+<!-- Bundle the theme and original illustration with the executable. -->
+<RCC>
+    <qresource prefix="/">
+        <file>theme.qss</file>
+        <file>icons/limit-timer.png</file>
+        <file>icons/limit-timer.ico</file>
+    </qresource>
+</RCC>

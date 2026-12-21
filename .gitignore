@@ -1,0 +1,8 @@
+# Ignore the local Qt kit, generated builds, releases, and editor settings.
+.qt/
+build*/
+dist/
+aqtinstall.log*
+*.user
+*.7z
+.vs/

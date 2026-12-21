@@ -1,0 +1,3 @@
+// Embed the supplied illustration at Windows icon sizes.
+#include <windows.h>
+1 ICON "icons/limit-timer.ico"
